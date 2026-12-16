@@ -1,0 +1,23 @@
+gen  0 best   67.45 mean  323.77 hof   67.45 sims 48 t     47s
+gen  1 best   67.45 mean  172.08 hof   67.45 sims 88 t     78s
+gen  2 best   60.65 mean   97.73 hof   60.65 sims 124 t    110s
+gen  3 best   51.08 mean   80.38 hof   51.08 sims 158 t    131s
+gen  4 best   48.34 mean   56.19 hof   48.34 sims 200 t    149s
+gen  5 best   48.22 mean   51.20 hof   48.22 sims 236 t    165s
+gen  6 best   48.00 mean   49.19 hof   48.00 sims 272 t    182s
+gen  7 best   45.59 mean   48.40 hof   45.59 sims 314 t    201s
+gen  8 best   45.59 mean   47.83 hof   45.59 sims 352 t    218s
+gen  9 best   40.59 mean   46.44 hof   40.59 sims 390 t    235s
+gen 10 best   39.61 mean   44.99 hof   39.61 sims 428 t    253s
+gen 11 best   39.23 mean   43.34 hof   39.23 sims 464 t    271s
+gen 12 best   37.78 mean   40.17 hof   37.78 sims 496 t    286s
+gen 13 best   36.95 mean   39.13 hof   36.95 sims 532 t    305s
+gen 14 best   35.79 mean   38.17 hof   35.79 sims 574 t    329s
+gen 15 best   35.79 mean   38.13 hof   35.79 sims 616 t    350s
+gen 16 best   35.62 mean   37.00 hof   35.62 sims 654 t    369s
+gen 17 best   34.02 mean   36.69 hof   34.02 sims 692 t    387s
+gen 18 best   34.02 mean   35.90 hof   34.02 sims 736 t    409s
+gen 19 best   33.32 mean   35.30 hof   33.32 sims 776 t    431s
+gen 20 best   33.32 mean   35.13 hof   33.32 sims 816 t    451s
+{"cycle_s": 64.86134949713038, "greens": {"J1": [21.05, 5.88, 12.05, 5.88], "J2": [19.2, 9.74, 9.89, 6.03]}, "offset_s": 32.325136822930276} 
+test mean {'avg_wait_s': 34.25, 'avg_travel_time_s': 109.27, 'avg_queue_veh': 31.06, 'throughput_vph': 3003.56, 'completion_rate': 1.0, 'max_queue_veh': 69.17, 'teleports': 0.0, 'switches': 247.5}
