@@ -1,0 +1,14 @@
+seed 201 9216 vehicles
+seed 202 9461 vehicles
+seed 203 10243 vehicles
+seed 204 9249 vehicles
+seed 205 8960 vehicles
+seed 206 7946 vehicles
+seed 207 8756 vehicles
+seed 208 11039 vehicles
+seed 209 9755 vehicles
+seed 210 9113 vehicles
+seed 211 10383 vehicles
+seed 212 9242 vehicles
+seed 213 7806 vehicles
+saved results/pred_data.npz wall per run [20, 21, 19, 20, 20, 18, 17, 22, 20, 19, 21, 19, 12]
