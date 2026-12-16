@@ -1,4 +1,4 @@
-# Intelligent Traffic Management and Traffic Light Optimization (Project C)
+# Intelligent Traffic Management and Traffic Light Optimization 
 
 Signal control of a two-junction arterial corridor in the SUMO traffic simulator:
 - a Genetic Algorithm (GA) optimises the fixed signal plan;
